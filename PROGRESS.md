@@ -3,12 +3,13 @@
 > New session? Start with: "Read PROGRESS.md and continue."
 
 ## Live URL
-- Not deployed yet (waiting on Vercel sign-in).
+- **https://arrakis-comply.vercel.app** (Vercel account team: "Dingo", Hobby plan)
+- Code: https://github.com/scox2682-dot/arrakis-comply (branch `main`)
 
 ## Phase status
 | Phase | Status |
 |---|---|
-| 1. Project setup + hello page on Vercel | 🟡 Code done & builds; deploy pending Vercel sign-in |
+| 1. Project setup + hello page on Vercel | ✅ Done, live |
 | 2. Auth + organizations + roles | ⏳ Not started |
 | 3. Ads & Labels Checker | ⏳ Not started |
 | 4. Approval workflow + audit log + PDF export | ⏳ Not started |
@@ -24,8 +25,10 @@
 
 ## Accounts / keys still needed
 - [x] GitHub account (username: scox2682-dot), repo `arrakis-comply` created
-- [ ] **Claude ↔ GitHub connection**: Claude can't see the repo yet. Connect at https://claude.ai/connect-github and install the Claude GitHub App on `arrakis-comply`
-- [ ] Vercel sign-in (device login link given in chat)
+- [x] Claude GitHub App installed on `arrakis-comply`
+- [x] Vercel account + project `arrakis-comply` created
+- [ ] (Optional) Vercel ↔ GitHub auto-deploy: Vercel → Account Settings → Authentication → Connect GitHub. Until then, Claude deploys with the Vercel CLI (`vercel deploy --prod`), which needs a fresh `vercel login` each new session
+- [ ] (Recommended) Turn on 2FA for Vercel: https://vercel.com/account/settings/authentication
 - [ ] Supabase project (Phase 2)
 - [ ] Anthropic API credits + key (Phase 3)
 - [ ] Stripe account in test mode (Phase 5)
