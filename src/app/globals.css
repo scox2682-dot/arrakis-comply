@@ -19,3 +19,8 @@ body {
   background: var(--color-navy-950);
   color: var(--color-sand-100);
 }
+
+@media print {
+  body { background: #fff; color: #111; }
+  @page { margin: 14mm; }
+}

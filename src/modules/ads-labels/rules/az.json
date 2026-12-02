@@ -1,0 +1,598 @@
+{
+  "state": "AZ",
+  "name": "Arizona marijuana advertising & labeling",
+  "version": "AZ-2026.12.02-draft1",
+  "effectiveNote": "A.R.S. 36-2859 text as amended (HB 2179), fetched from azleg.gov on 2026-12-02.",
+  "requiredWarning": "Do not use marijuana if you are under twenty-one years of age or pregnant. Keep marijuana out of reach of children.",
+  "rules": [
+    {
+      "id": "AZ-ADV-01",
+      "title": "No advertising to people under 21",
+      "description": "Advertising may not target or have a special attractiveness to people under 21 (for example: youth slang, school themes, kid-oriented media, very young-looking models), beyond general attractiveness to adults 21+.",
+      "citation": "A.R.S. 36-2859(C)(1), (C)(1)(e)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02859.htm",
+      "severity": "high",
+      "appliesTo": "advertising",
+      "channels": [
+        "all"
+      ],
+      "detect": {
+        "keywords": [
+          "kids",
+          "teen",
+          "teens",
+          "back to school",
+          "school",
+          "student",
+          "students",
+          "playground",
+          "youth",
+          "minors",
+          "prom",
+          "homework"
+        ]
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Remove youth-oriented language, themes or imagery; aim the creative clearly at adults 21+."
+    },
+    {
+      "id": "AZ-ADV-02",
+      "title": "No look-alikes of kids' food or drink brands",
+      "description": "Product names, slogans or visuals may not resemble or imitate food or drink brands marketed to children (candy, cereal, snack and soda brands).",
+      "citation": "A.R.S. 36-2859(C)(1)(a); 36-2860(A)(3)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02859.htm",
+      "severity": "high",
+      "appliesTo": "both",
+      "channels": [
+        "all"
+      ],
+      "detect": {
+        "keywords": [
+          "skittles",
+          "skittlez",
+          "sour patch",
+          "nerds",
+          "warheads",
+          "starburst",
+          "oreo",
+          "cheetos",
+          "doritos",
+          "froot loops",
+          "fruity pebbles",
+          "trix",
+          "lucky charms",
+          "cap'n crunch",
+          "capn crunch",
+          "airheads",
+          "jolly rancher",
+          "gushers",
+          "fruit roll",
+          "haribo",
+          "m&m",
+          "reese",
+          "twix",
+          "kit kat",
+          "takis",
+          "lunchables",
+          "capri sun",
+          "kool-aid",
+          "kool aid",
+          "pop-tart",
+          "pop tart"
+        ]
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Rename the product or rework the design so it does not echo any candy, cereal, snack or drink brand."
+    },
+    {
+      "id": "AZ-ADV-03",
+      "title": "No toys, cartoons, or animated/fictional characters",
+      "description": "No images or likenesses of toys, cartoons, or animated or fictional characters (expressly including Santa Claus) designed to appeal to people under 21. Mascots, superheroes, holiday characters and cartoon-style artwork are common triggers.",
+      "citation": "A.R.S. 36-2859(C)(1)(b)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02859.htm",
+      "severity": "high",
+      "appliesTo": "both",
+      "channels": [
+        "all"
+      ],
+      "detect": {
+        "keywords": [
+          "santa",
+          "santa claus",
+          "st. nick",
+          "elf",
+          "elves",
+          "reindeer",
+          "rudolph",
+          "easter bunny",
+          "cartoon",
+          "anime",
+          "mascot",
+          "superhero",
+          "unicorn",
+          "teddy",
+          "toy",
+          "toys",
+          "mickey",
+          "spongebob",
+          "pokemon",
+          "minion",
+          "grinch",
+          "frosty"
+        ]
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Remove the character, cartoon, toy or holiday figure (including Santa). Use product, lifestyle-without-consumption or brand imagery instead."
+    },
+    {
+      "id": "AZ-ADV-04",
+      "title": "No depictions of consumption",
+      "description": "Advertising may not include images or visual representations of people consuming marijuana or marijuana products (smoking, vaping, eating edibles, exhaling smoke).",
+      "citation": "A.R.S. 36-2859(C)(1)(c)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02859.htm",
+      "severity": "high",
+      "appliesTo": "advertising",
+      "channels": [
+        "all"
+      ],
+      "detect": {
+        "keywords": [
+          "smoking",
+          "smoke up",
+          "light up",
+          "blaze",
+          "blazing",
+          "puff",
+          "hit this",
+          "take a hit",
+          "rip",
+          "dab",
+          "dabbing",
+          "vaping",
+          "exhale",
+          "get high",
+          "getting high",
+          "sesh"
+        ]
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Remove any image or wording showing someone smoking, vaping, eating or otherwise consuming the product."
+    },
+    {
+      "id": "AZ-ADV-05",
+      "title": "No potency or THC levels in ads",
+      "description": "Advertising may not state the potency or THC levels of marijuana or marijuana products (e.g., '32% THC', '100mg'). Potency belongs on the product label, not in the ad.",
+      "citation": "A.R.S. 36-2859(C)(1)(d)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02859.htm",
+      "severity": "high",
+      "appliesTo": "advertising",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok",
+        "x",
+        "website",
+        "email_sms",
+        "billboard",
+        "print",
+        "radio_tv",
+        "in_store",
+        "event"
+      ],
+      "detect": {
+        "patterns": [
+          "\\b\\d{1,3}(\\.\\d+)?\\s?%\\s?(thc|thca|total thc|cannabinoids?)\\b",
+          "\\b\\d{1,4}\\s?mg\\b",
+          "\\bpotency\\b",
+          "\\bstrongest\\b",
+          "\\bhighest thc\\b"
+        ]
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Remove THC percentages, milligram amounts and potency claims from the ad."
+    },
+    {
+      "id": "AZ-ADV-06",
+      "title": "No ads in or on public transit",
+      "description": "No advertising at, on or within public airports, public transportation shelters, public buses, trains, shuttles or trams.",
+      "citation": "A.R.S. 36-2859(C)(2)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02859.htm",
+      "severity": "high",
+      "appliesTo": "advertising",
+      "channels": [
+        "billboard",
+        "print",
+        "transit"
+      ],
+      "detect": {
+        "keywords": [
+          "bus",
+          "bus stop",
+          "bus shelter",
+          "light rail",
+          "valley metro",
+          "airport",
+          "sky harbor",
+          "tram",
+          "streetcar",
+          "shuttle",
+          "transit"
+        ],
+        "alwaysOnChannels": [
+          "transit"
+        ]
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Do not place this ad at airports, transit shelters or on buses, trains, shuttles or trams."
+    },
+    {
+      "id": "AZ-ADV-07",
+      "title": "Digital audience must be at least 73.6% adults 21+",
+      "description": "Electronic, social media and website advertising is allowed only if at least 73.6% of the audience is expected to be 21 or older. Confirm platform age targeting/age-gating and keep the audience data on file.",
+      "citation": "A.R.S. 36-2859(C)(3)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02859.htm",
+      "severity": "medium",
+      "appliesTo": "advertising",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok",
+        "x",
+        "website",
+        "email_sms"
+      ],
+      "detect": {
+        "reminder": "Confirm the audience for this placement is expected to be at least 73.6% age 21+ (age-gate the website; use 21+ targeting on social), and keep proof."
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Restrict targeting to 21+, age-gate the landing page, and save the platform's audience report."
+    },
+    {
+      "id": "AZ-ADV-08",
+      "title": "No untrue or misleading health or effect claims",
+      "description": "No health-related statement, or statement about the effects of marijuana on health, that is known to be untrue. Avoid medical claims (cures, treats, heals), safety guarantees, and misleading product claims.",
+      "citation": "A.R.S. 36-2859(C)(4); 36-2860(A)(1)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02859.htm",
+      "severity": "high",
+      "appliesTo": "both",
+      "channels": [
+        "all"
+      ],
+      "detect": {
+        "keywords": [
+          "cure",
+          "cures",
+          "curing",
+          "treats",
+          "treatment for",
+          "heals",
+          "healing",
+          "cancer",
+          "fda approved",
+          "fda-approved",
+          "no side effects",
+          "100% safe",
+          "completely safe",
+          "risk free",
+          "risk-free",
+          "doctor recommended",
+          "clinically proven",
+          "guaranteed",
+          "non-addictive",
+          "anxiety relief",
+          "relieves anxiety",
+          "cures insomnia",
+          "medicine"
+        ]
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Remove the health or effect claim, or replace it with a neutral, truthful product description."
+    },
+    {
+      "id": "AZ-ADV-09",
+      "title": "Sporting event sponsorship limits",
+      "description": "Sponsoring a sporting event is allowed only if at least 73.6% of the audience is expected to be 21+ or the sponsored organization gives written approval; sponsorship acknowledgments must follow all advertising restrictions.",
+      "citation": "A.R.S. 36-2859(C)(5)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02859.htm",
+      "severity": "medium",
+      "appliesTo": "advertising",
+      "channels": [
+        "event"
+      ],
+      "detect": {
+        "keywords": [
+          "sponsor",
+          "sponsored by",
+          "presented by",
+          "tournament",
+          "game day",
+          "league",
+          "5k"
+        ],
+        "alwaysOnChannels": [
+          "event"
+        ]
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Get written approval from the sponsored organization or documentation that 73.6%+ of the audience is 21+."
+    },
+    {
+      "id": "AZ-ADV-10",
+      "title": "Required warning must be present",
+      "description": "All advertising must contain this conspicuous and legible warning: \"Do not use marijuana if you are under twenty-one years of age or pregnant. Keep marijuana out of reach of children.\"",
+      "citation": "A.R.S. 36-2859(D), (F)(3)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02859.htm",
+      "severity": "high",
+      "appliesTo": "advertising",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok",
+        "x",
+        "website",
+        "email_sms",
+        "billboard",
+        "print",
+        "radio_tv",
+        "transit",
+        "in_store",
+        "event"
+      ],
+      "detect": {
+        "requiresWarning": true
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Add the exact warning: \"Do not use marijuana if you are under twenty-one years of age or pregnant. Keep marijuana out of reach of children.\""
+    },
+    {
+      "id": "AZ-ADV-11",
+      "title": "Warning size and format",
+      "description": "Printed warnings must occupy at least 10% of the advertising area in black font on a white background. On billboards, the warning type must be at least 10% of the size of the largest type in the ad.",
+      "citation": "A.R.S. 36-2859(D)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02859.htm",
+      "severity": "medium",
+      "appliesTo": "advertising",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok",
+        "x",
+        "website",
+        "billboard",
+        "print",
+        "transit",
+        "in_store",
+        "event"
+      ],
+      "detect": {
+        "reminder": "Verify the warning takes up at least 10% of the ad area in black text on a white background (billboards: at least 10% of the largest type size)."
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Size the warning to at least 10% of the ad area, black text on a white background (billboards: at least 10% of the largest type)."
+    },
+    {
+      "id": "AZ-ADV-12",
+      "title": "Billboards: 1,000-foot buffer",
+      "description": "No billboard within 1,000 radial feet of a child care center, church, substance abuse recovery facility, public park, public playground, or school (preschool through grade 12).",
+      "citation": "A.R.S. 36-2859(E)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02859.htm",
+      "severity": "medium",
+      "appliesTo": "advertising",
+      "channels": [
+        "billboard"
+      ],
+      "detect": {
+        "reminder": "Confirm the billboard location is more than 1,000 feet from any child care center, church, recovery facility, public park, playground, or K-12/preschool."
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Check the billboard address against nearby schools, parks, playgrounds, churches, child care and recovery facilities (1,000 ft)."
+    },
+    {
+      "id": "AZ-ADV-13",
+      "title": "Identify business name and license/registration number",
+      "description": "The ad must accurately and legibly identify the marijuana establishment or dispensary responsible for it, by name AND license number or registration number.",
+      "citation": "A.R.S. 36-2859(F)(2)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02859.htm",
+      "severity": "high",
+      "appliesTo": "advertising",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok",
+        "x",
+        "website",
+        "email_sms",
+        "billboard",
+        "print",
+        "radio_tv",
+        "transit",
+        "in_store",
+        "event"
+      ],
+      "detect": {
+        "requiresBusinessIdentity": true
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Add your business name and ADHS license or registration number, legibly, to the ad."
+    },
+    {
+      "id": "AZ-ADV-14",
+      "title": "Age affirmation for direct messages",
+      "description": "Direct, individualized communication (DMs, texts, chats, emails to individuals) must use an age-affirmation method (user confirmation, birth date, registration) to verify the recipient is 21+. Opt-in messages to an established, age-affirmed customer base are not 'advertising' under subsection M.",
+      "citation": "A.R.S. 36-2859(G), (M)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02859.htm",
+      "severity": "medium",
+      "appliesTo": "advertising",
+      "channels": [
+        "email_sms",
+        "instagram",
+        "facebook",
+        "tiktok",
+        "x"
+      ],
+      "detect": {
+        "keywords": [
+          "dm us",
+          "dm me",
+          "text us",
+          "message us",
+          "chat with us",
+          "reply to"
+        ],
+        "alwaysOnChannels": [
+          "email_sms"
+        ]
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Add an age-affirmation step (birth date or 21+ confirmation) before any one-on-one conversation."
+    },
+    {
+      "id": "AZ-PKG-01",
+      "title": "No false or misleading packaging or labels",
+      "description": "Marijuana and marijuana products may not be packaged or labeled in a false or misleading manner.",
+      "citation": "A.R.S. 36-2860(A)(1)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02860.htm",
+      "severity": "high",
+      "appliesTo": "packaging",
+      "channels": [
+        "packaging"
+      ],
+      "detect": {
+        "keywords": [
+          "organic",
+          "all natural",
+          "100% natural",
+          "lab certified",
+          "fda",
+          "no side effects",
+          "safe for"
+        ]
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Remove or substantiate the claim; keep packaging statements accurate and verifiable."
+    },
+    {
+      "id": "AZ-PKG-02",
+      "title": "No products shaped like people, animals, insects, fruit, toys or cartoons",
+      "description": "Products may not be made or sold in the form of a human, animal, insect, fruit, toy or cartoon (e.g., gummy bears, worms, fruit slices).",
+      "citation": "A.R.S. 36-2860(A)(2)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02860.htm",
+      "severity": "high",
+      "appliesTo": "packaging",
+      "channels": [
+        "packaging"
+      ],
+      "detect": {
+        "keywords": [
+          "gummy bear",
+          "gummy bears",
+          "gummy worm",
+          "worms",
+          "bears",
+          "animal",
+          "fruit slice",
+          "peach ring",
+          "peach rings",
+          "shark",
+          "frog",
+          "butterfly",
+          "dinosaur",
+          "people shaped"
+        ]
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Use a neutral product shape (square, round, disc) rather than animal, fruit, people, insect or toy shapes."
+    },
+    {
+      "id": "AZ-PKG-03",
+      "title": "Clearly labeled container with accurate warnings",
+      "description": "Products must be sold in clearly and conspicuously labeled containers that contain accurate warnings about the use of marijuana or marijuana products. Exact label contents are set by ADHS rule (see AZ-PKG-06).",
+      "citation": "A.R.S. 36-2854(A)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02854.htm",
+      "severity": "high",
+      "appliesTo": "packaging",
+      "channels": [
+        "packaging"
+      ],
+      "detect": {
+        "reminder": "Confirm the container label is clear and conspicuous and carries the ADHS-required warnings."
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Make sure the label is clear and conspicuous and includes the ADHS-required warnings."
+    },
+    {
+      "id": "AZ-PKG-04",
+      "title": "Edible potency limits",
+      "description": "Edible marijuana products are limited to no more than 10 mg THC per serving and 100 mg THC per package.",
+      "citation": "A.R.S. 36-2854(A)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02854.htm",
+      "severity": "high",
+      "appliesTo": "packaging",
+      "channels": [
+        "packaging"
+      ],
+      "detect": {
+        "edibleLimits": {
+          "perServingMg": 10,
+          "perPackageMg": 100
+        }
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Reformulate or relabel so each serving is no more than 10 mg THC and the package no more than 100 mg THC."
+    },
+    {
+      "id": "AZ-PKG-05",
+      "title": "Child-resistant packaging on exit",
+      "description": "Marijuana and marijuana products must be placed in child-resistant packaging on exit from the establishment.",
+      "citation": "A.R.S. 36-2854(A)",
+      "sourceUrl": "https://www.azleg.gov/ars/36/02854.htm",
+      "severity": "medium",
+      "appliesTo": "packaging",
+      "channels": [
+        "packaging"
+      ],
+      "detect": {
+        "reminder": "Confirm this package (or the exit bag) is child-resistant."
+      },
+      "sourceVerified": true,
+      "needsLegalReview": true,
+      "suggestedFix": "Confirm the package or exit bag is certified child-resistant."
+    },
+    {
+      "id": "AZ-PKG-06",
+      "title": "ADHS label content requirements",
+      "description": "ADHS rules list the information each label must carry (for example: establishment name and license number, product name, net weight, THC/CBD potency, testing information, harvest/manufacture dates, and the ADHS-required warnings). PLACEHOLDER: the rule text (Arizona Administrative Code Title 9, Chapter 18) has not been fetched yet and must be checked against the current rules.",
+      "citation": "A.A.C. Title 9, Chapter 18 (ADHS adult-use marijuana rules) - section to be confirmed",
+      "sourceUrl": "https://www.azdhs.gov/licensing/marijuana/adult-use-marijuana/index.php#rules",
+      "severity": "medium",
+      "appliesTo": "packaging",
+      "channels": [
+        "packaging"
+      ],
+      "detect": {
+        "reminder": "Check the label against the full ADHS label checklist (name + license #, product name, net weight, potency, testing info, dates, required warnings)."
+      },
+      "sourceVerified": false,
+      "needsLegalReview": true,
+      "suggestedFix": "Compare the label to the full ADHS checklist and add anything missing."
+    }
+  ]
+}
