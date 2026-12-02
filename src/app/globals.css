@@ -1,26 +1,21 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Arrakis brand tokens: dark navy + desert orange */
+@theme {
+  --color-navy-950: #070d1a;
+  --color-navy-900: #0b1426;
+  --color-navy-800: #12203b;
+  --color-navy-700: #1b2d50;
+  --color-navy-600: #2a4170;
+  --color-sand-100: #f6efe4;
+  --color-sand-300: #e6d3b3;
+  --color-desert-400: #f39a4b;
+  --color-desert-500: #e8792b;
+  --color-desert-600: #c9601a;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-navy-950);
+  color: var(--color-sand-100);
 }
